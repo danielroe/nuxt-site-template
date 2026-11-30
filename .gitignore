@@ -28,3 +28,6 @@ logs
 test-results/
 coverage/
 playwright-report/
+
+# Local workmux state
+.workmux/

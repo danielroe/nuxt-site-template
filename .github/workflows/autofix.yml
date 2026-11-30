@@ -23,19 +23,16 @@ jobs:
       - name: 📦 Install dependencies
         run: pnpm install
 
-      - name: 📦 Install browsers
-        run: pnpm playwright install
-
       - name: 🔠 Fix lint errors
         run: pnpm lint --fix
 
       - name: 🧪 Update unit test snapshots
         run: pnpm test:unit -u
 
+      - name: 📦 Install browsers
+        run: pnpm playwright install chromium --with-deps
+
       - name: 🏃 Update component test snapshots
         run: pnpm test:nuxt -u
-
-      - name: 🖥️ Update browser test snapshots
-        run: pnpm test:browser --update-snapshots
 
       - uses: autofix-ci/action@635ffb0c9798bd160680f18fd73371e355b85f27 # 635ffb0c9798bd160680f18fd73371e355b85f27

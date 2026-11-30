@@ -13,13 +13,12 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'en' },
+      title: 'Nuxt Site Template',
     },
   },
-  future: {
-    compatibilityVersion: 5,
-  },
-  experimental: {
-    typedPages: true,
+  site: {
+    url: 'https://example.com',
+    name: 'Nuxt Site Template',
   },
   compatibilityDate: '2025-09-03',
   eslint: {

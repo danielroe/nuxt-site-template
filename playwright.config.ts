@@ -8,11 +8,14 @@ export default defineConfig<ConfigOptions>({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   workers: process.env.CI ? 1 : undefined,
-  reporter: 'html',
+  reporter: [['html', { open: 'never' }]],
+  // Screenshots are generated in the Playwright container, so they only match on Linux.
+  ignoreSnapshots: !process.env.CI,
   use: {
     trace: 'on-first-retry',
     nuxt: {
       rootDir: fileURLToPath(new URL('.', import.meta.url)),
+      env: { NUXT_APP_SECRET: 'playwright-test-secret-that-is-long-enough' },
     },
   },
   projects: [

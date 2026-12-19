@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@nuxt/test-utils": "4.5.0",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.1",
     "@vitest/browser-playwright": "5.1.2",
     "@vitest/coverage-v8": "5.1.2",
     "@vue/test-utils": "2.6.0",
@@ -47,11 +47,11 @@
     "happy-dom": "21.0.4",
     "nano-staged": "1.0.2",
     "nitro": "^3.0.261211-rc",
-    "playwright-core": "1.65.2",
+    "playwright-core": "1.66.1",
     "simple-git-hooks": "2.14.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2",
-    "vue-tsc": "3.4.0"
+    "vue-tsc": "3.4.3"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm nano-staged"
@@ -64,7 +64,7 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.30.1",
       "onFail": "download"
     }
   },

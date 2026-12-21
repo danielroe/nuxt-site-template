@@ -1,6 +1,6 @@
 # Nuxt Site Template
 
-A starting point for a Nuxt site, with linting, type checking, unit/component tests (Vitest), browser tests (Playwright) and OG images already configured. It runs on Node 26 and the Nuxt 5 nightly.
+A starting point for a Nuxt site, with linting, type checking, unit/component tests (Vitest), browser tests (Playwright) and OG images already configured. It runs on Node 26 and the Nuxt 5 alpha.
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 

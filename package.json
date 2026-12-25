@@ -34,7 +34,7 @@
     "lru-cache": "^11.5.4",
     "nuxt": "^5.0.0-alpha.0",
     "nuxt-og-image": "^7.3.0",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-router": "^5.6.0"
   },
   "devDependencies": {
